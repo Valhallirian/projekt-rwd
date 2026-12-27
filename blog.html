@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog i recenzje gier planszowych – Kości Zostały Rzucone</title>
+  <meta name="description" content="Sklep internetowy i stacjonarny Kości Zostały Rzucone. Odkryj gry planszowe, karciane, fabularne, akcesoria RPG oraz przeczytaj rzetelne recenzje i poradniki na naszym blogu.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://valhallirian.github.io/projekt-rwd/blog.html">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Kości Zostały Rzucone – Sklep z grami planszowymi i blog">
+  <meta property="og:description" content="Gry planszowe, karciane, RPG i akcesoria dla graczy oraz recenzje i poradniki. Sprawdź naszą ofertę!">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://valhallirian.github.io/projekt-rwd/blog.html">
+  <meta property="og:image" content="https://valhallirian.github.io/projekt-rwd/img/hero-planszowki.jpg">
+
+  <!-- Google Fonts: Montserrat i Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS (CDN jsDelivr) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Style własne -->
+  <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+  
+    <!-- Wspólny nagłówek i nawigacja (active przy Blog) -->
+  <header>
+    <nav class="navbar navbar-expand-lg site-navbar py-2" aria-label="Nawigacja główna">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Kości Zostały Rzucone</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Przełącz nawigację">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-1">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Start</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="sklep.html">Sklep</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="kontakt.html">Kontakt</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="konto.html">Moje konto</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="koszyk.html">Koszyk (2)</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="py-4">
+    <div class="container">
+      
+      <!-- Okruszki (Breadcrumbs) -->
+      <nav aria-label="Ścieżka nawigacji" class="mb-3">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Start</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Blog</li>
+        </ol>
+      </nav>
+      <header class="mb-4">
+        <h1 class="mb-2">Blog i recenzje gier planszowych</h1>
+        <p class="lead mb-0">Rzetelne testy nowości, poradniki dla początkujących i zaawansowanych graczy oraz relacje ze spotkań przy stole.</p>
+      </header>
+
+      <!-- Pasek kategorii bloga -->
+      <section class="section-surface p-3 rounded border mb-4" aria-label="Kategorie artykułów">
+        <div class="d-flex flex-wrap gap-2 align-items-center">
+          <span class="fw-semibold me-2">Kategorie:</span>
+          <a href="blog.html" class="btn btn-brand-primary">Wszystkie wpisy</a>
+          <a href="blog.html" class="btn btn-brand-outline">Recenzje gier</a>
+          <a href="blog.html" class="btn btn-brand-outline">Poradniki zakupowe</a>
+          <a href="blog.html" class="btn btn-brand-outline">Wydarzenia i turnieje</a>
+        </div>
+      </section>
+
+      <!-- Lista wpisów blogowych -->
+      <section aria-label="Lista artykułów na blogu">
+        <div class="row g-4">
+          
+          <!-- Wpis 1 -->
+          <div class="col-12 col-md-6">
+            <article class="card card-brand">
+              <img src="img/blog-1.jpg" class="card-img-top" alt="Rozgrywka testowa w grę strategiczną na drewnianym stole">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge badge-cta">Recenzja</span>
+                  <small class="text-body-secondary">15 grudnia 2026</small>
+                </div>
+                <h2 class="h4 card-title">Recenzja gry strategicznej – czy warto po nią sięgnąć w 2026 roku?</h2>
+                <p class="card-text">Szczegółowa analiza mechaniki, regrywalności, skalowania na 2, 3 i 4 graczy oraz jakości wykonania komponentów w pudełku.</p>
+                <a href="single.html" class="btn btn-brand-primary align-self-start mt-auto">Czytaj cały artykuł</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Wpis 2 -->
+          <div class="col-12 col-md-6">
+            <article class="card card-brand">
+              <img src="img/blog-2.jpg" class="card-img-top" alt="Zestaw różnorodnych gier planszowych polecanych na start">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge badge-brand">Poradnik</span>
+                  <small class="text-body-secondary">8 grudnia 2026</small>
+                </div>
+                <h2 class="h4 card-title">Jak wybrać pierwszą grę planszową dla rodziny lub grupy znajomych?</h2>
+                <p class="card-text">Praktyczny przewodnik po gatunkach gier, czasie trwania partii oraz poziomie trudności zasad – idealny przed zakupem prezentu.</p>
+                <a href="single.html" class="btn btn-brand-primary align-self-start mt-auto">Czytaj cały artykuł</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Wpis 3 -->
+          <div class="col-12 col-md-6">
+            <article class="card card-brand">
+              <img src="img/produkt-2.jpg" class="card-img-top" alt="Zestaw wielościennych kości RPG ułożonych obok karty postaci">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge badge-brand">Poradnik RPG</span>
+                  <small class="text-body-secondary">1 grudnia 2026</small>
+                </div>
+                <h2 class="h4 card-title">Pierwsza sesja RPG bez stresu – czego potrzebuje początkujący gracz?</h2>
+                <p class="card-text">Podpowiadamy, jak skompletować pierwszy zestaw kości K4–K20, przygotować kartę postaci i odnaleźć się w pierwszej przygodzie.</p>
+                <a href="single.html" class="btn btn-brand-primary align-self-start mt-auto">Czytaj cały artykuł</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Wpis 4 -->
+          <div class="col-12 col-md-6">
+            <article class="card card-brand">
+              <img src="img/hero-planszowki.jpg" class="card-img-top" alt="Gracze podczas wieczornego turnieju w sklepie stacjonarnym">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge badge-cta">Wydarzenia</span>
+                  <small class="text-body-secondary">24 listopada 2026</small>
+                </div>
+                <h2 class="h4 card-title">Podsumowanie zimowego turnieju gier karcianych w naszym sklepie</h2>
+                <p class="card-text">Relacja z sobotnich rozgrywek przy ośmiu stołach, najciekawsze zagrania finałowe oraz zapowiedź kolejnego spotkania w styczniu.</p>
+                <a href="single.html" class="btn btn-brand-primary align-self-start mt-auto">Czytaj cały artykuł</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Wspólna stopka -->
+  <footer class="site-footer py-5 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h2 class="h5">Kości Zostały Rzucone</h2>
+          <p class="mb-0">Sklep stacjonarny i internetowy z grami planszowymi, karcianymi, RPG oraz akcesoriami dla graczy w każdym wieku.</p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h2 class="h5">Nawigacja</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="index.html">Strona główna</a></li>
+            <li><a href="sklep.html">Katalog sklepu</a></li>
+            <li><a href="blog.html">Blog i recenzje</a></li>
+            <li><a href="kontakt.html">Kontakt i sklep stacjonarny</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4">
+          <h2 class="h5">Strefa klienta i informacje</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="konto.html">Moje konto</a></li>
+            <li><a href="koszyk.html">Koszyk</a></li>
+            <li><a href="polityka-prywatnosci.html">Polityka prywatności</a></li>
+            <li><a href="404.html">Strona błędu 404 (podgląd)</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-light my-4">
+      <p class="text-center mb-0">&copy; 2026 Kości Zostały Rzucone. Wszelkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+  
+  <!-- Bootstrap 5.3.3 JS Bundle (CDN jsDelivr) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
