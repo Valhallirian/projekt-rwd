@@ -1,0 +1,224 @@
+/* Zmienne kolorów i typografii zgodne z kartą projektu: Kości Zostały Rzucone */
+:root {
+  --color-primary: #1E3A5F;
+  --color-secondary: #F4F1EA;
+  --color-cta: #C0392B;
+  --color-text: #1C1E21;
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* Podstawowe ustawienia i ochrona przed poziomym przewijaniem */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background-color: var(--color-secondary);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar-brand {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Dostępność WCAG: wyraźny wskaźnik fokusu dla klawiatury */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--color-cta);
+  outline-offset: 2px;
+}
+
+/* Cele dotykowe min. 44x44 px (WCAG) */
+.btn,
+.nav-link,
+.navbar-toggler,
+.form-control,
+.form-select,
+.page-link {
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-control,
+.form-select {
+  display: block;
+  background-color: #fff;
+  color: var(--color-text);
+  border-color: var(--color-primary);
+}
+
+/* Nawigacja główna */
+.site-navbar {
+  background-color: var(--color-primary);
+}
+
+.site-navbar .navbar-brand,
+.site-navbar .nav-link {
+  color: #fff;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link:focus {
+  color: var(--color-secondary);
+  text-decoration: underline;
+}
+
+.site-navbar .nav-link.active {
+  color: #fff;
+  font-weight: 700;
+  border-bottom: 3px solid var(--color-cta);
+}
+
+.site-navbar .navbar-toggler {
+  border-color: #fff;
+  color: #fff;
+}
+
+/* Przyciski marki (kontrast z białym tekstem > 4.5:1) */
+.btn-cta {
+  background-color: var(--color-cta);
+  border-color: var(--color-cta);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.btn-cta:hover,
+.btn-cta:focus {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+
+.btn-brand-primary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.btn-brand-primary:hover,
+.btn-brand-primary:focus {
+  background-color: var(--color-cta);
+  border-color: var(--color-cta);
+  color: #fff;
+}
+
+.btn-brand-outline {
+  background-color: #fff;
+  border: 2px solid var(--color-primary);
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.btn-brand-outline:hover,
+.btn-brand-outline:focus {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+/* Sekcje i karty */
+.hero-section {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+.hero-section h1,
+.hero-section p {
+  color: #fff;
+}
+
+.section-surface {
+  background-color: #fff;
+}
+
+.card-brand {
+  background-color: #fff;
+  border: 1px solid var(--color-primary);
+  height: 100%;
+}
+
+.badge-brand {
+  background-color: var(--color-primary);
+  color: #fff;
+  font-weight: 600;
+}
+
+.badge-cta {
+  background-color: var(--color-cta);
+  color: #fff;
+  font-weight: 600;
+}
+
+.price-tag {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+/* Okruszki (Breadcrumbs) */
+.breadcrumb-item a {
+  color: var(--color-primary);
+  font-weight: 600;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.breadcrumb-item.active {
+  color: var(--color-text);
+}
+
+/* Stopka */
+.site-footer {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+.site-footer h2,
+.site-footer h3,
+.site-footer p {
+  color: #fff;
+}
+
+.site-footer a {
+  color: #fff;
+  text-decoration: underline;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.site-footer a:hover,
+.site-footer a:focus {
+  color: var(--color-secondary);
+}
