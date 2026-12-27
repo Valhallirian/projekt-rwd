@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kości Zostały Rzucone – Sklep z grami planszowymi i blog dla graczy</title>
+  <meta name="description" content="Sklep internetowy i stacjonarny Kości Zostały Rzucone. Odkryj gry planszowe, karciane, fabularne, akcesoria RPG oraz przeczytaj rzetelne recenzje i poradniki na naszym blogu.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://github.io">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Kości Zostały Rzucone – Sklep z grami planszowymi i blog">
+  <meta property="og:description" content="Gry planszowe, karciane, RPG i akcesoria dla graczy oraz recenzje i poradniki. Sprawdź naszą ofertę!">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.io">
+  <meta property="og:image" content="https://github.io">
+
+  <!-- Google Fonts: Montserrat i Inter -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS (CDN jsDelivr) -->
+  <link href="https://jsdelivr.net" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Style własne -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Dane strukturalne JSON-LD (Store / Organization) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Kości Zostały Rzucone",
+    "description": "Sklep internetowy oraz stacjonarny oferujący gry planszowe, karciane, fabularne oraz akcesoria dla graczy, połączony z blogiem pełnym recenzji i poradników.",
+    "url": "https://valhallirian.github.io/projekt-rwd/",
+    "image": "https://github.io",
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Wspólny nagłówek i nawigacja -->
+  <header>
+    <nav class="navbar navbar-expand-lg site-navbar py-2" aria-label="Nawigacja główna">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Kości Zostały Rzucone</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Przełącz nawigację">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-1">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Start</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="sklep.html">Sklep</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="kontakt.html">Kontakt</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="konto.html">Moje konto</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="koszyk.html">Koszyk (2)</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Sekcja powitalna (Hero) -->
+    <section class="hero-section py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-7">
+            <span class="badge badge-cta mb-3 px-3 py-2">Sklep i blog dla miłośników gier bez prądu</span>
+            <h1 class="display-5 mb-3">Zbierz ekipę przy stole – najlepszy wybór gier planszowych i akcesoriów</h1>
+            <p class="lead mb-4">Od szybkich karcianek na imprezę, przez gry rodzinne, aż po rozbudowane strategie i zestawy kości RPG. Sprawdź nasze bestsellery lub przeczytaj rzetelne recenzje przed zakupem.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="sklep.html" class="btn btn-cta btn-lg px-4">Przejdź do sklepu</a>
+              <a href="blog.html" class="btn btn-brand-outline btn-lg px-4">Czytaj recenzje na blogu</a>
+            </div>
+          </div>
+          <div class="col-12 col-lg-5">
+            <img src="img/hero-planszowki.jpg" alt="Stół przygotowany do rozgrywki w grę planszową z wielościennymi kośćmi i kartami" class="img-fluid rounded border border-light">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcja: Bestsellery sklepu -->
+    <section class="py-5" aria-labelledby="bestsellery-heading">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+          <div>
+            <h2 id="bestsellery-heading" class="mb-1">Bestsellery w naszym sklepie</h2>
+            <p class="mb-0">Tytuły i akcesoria, po które nasi klienci sięgają najczęściej.</p>
+          </div>
+          <a href="sklep.html" class="btn btn-brand-primary">Zobacz cały katalog</a>
+        </div>
+
+        <div class="row g-4">
+          <!-- Produkt 1 -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="card card-brand">
+              <img src="img/produkt-1.jpg" class="card-img-top" alt="Pudełko strategicznej gry planszowej Kroniki Północy wraz z drewnianymi pionkami">
+              <div class="card-body d-flex flex-column">
+                <span class="badge badge-brand align-self-start mb-2">Gra strategiczna</span>
+                <h3 class="h5 card-title">Kroniki Północy</h3>
+                <p class="card-text">Wciągająca gra ekonomiczno-przygodowa dla 2–4 graczy. Buduj osady i odkrywaj nowe lądy.</p>
+                <div class="mt-auto pt-3">
+                  <p class="price-tag mb-3">179,00 zł</p>
+                  <div class="d-grid gap-2">
+                    <a href="produkt.html" class="btn btn-brand-outline">Szczegóły gry</a>
+                    <a href="koszyk.html" class="btn btn-cta">Dodaj do koszyka</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Produkt 2 -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="card card-brand">
+              <img src="img/produkt-2.jpg" class="card-img-top" alt="Zestaw siedmiu wielościennych kości RPG w kolorze granatowo-złotym">
+              <div class="card-body d-flex flex-column">
+                <span class="badge badge-brand align-self-start mb-2">Akcesoria RPG</span>
+                <h3 class="h5 card-title">Zestaw kości K4–K20 „Smoczy Szafir”</h3>
+                <p class="card-text">Komplet 7 precyzyjnie wyważonych kości wielościennych z czytelnymi, złotymi cyframi.</p>
+                <div class="mt-auto pt-3">
+                  <p class="price-tag mb-3">39,00 zł</p>
+                  <div class="d-grid gap-2">
+                    <a href="produkt.html" class="btn btn-brand-outline">Szczegóły produktu</a>
+                    <a href="koszyk.html" class="btn btn-cta">Dodaj do koszyka</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Produkt 3 -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="card card-brand">
+              <img src="img/produkt-3.jpg" class="card-img-top" alt="Kolorowa gra karciana Leśna Polana rozłożona na drewnianym stole">
+              <div class="card-body d-flex flex-column">
+                <span class="badge badge-brand align-self-start mb-2">Gra rodzinna</span>
+                <h3 class="h5 card-title">Leśna Polana</h3>
+                <p class="card-text">Szybka gra karciana z prostymi zasadami, idealna na rodzinne popołudnie lub wyjazd.</p>
+                <div class="mt-auto pt-3">
+                  <p class="price-tag mb-3">69,00 zł</p>
+                  <div class="d-grid gap-2">
+                    <a href="produkt.html" class="btn btn-brand-outline">Szczegóły gry</a>
+                    <a href="koszyk.html" class="btn btn-cta">Dodaj do koszyka</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Produkt 4 -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="card card-brand">
+              <img src="img/produkt-4.jpg" class="card-img-top" alt="Obszyta mata neoprenowa na stół do gier karcianych i planszowych">
+              <div class="card-body d-flex flex-column">
+                <span class="badge badge-brand align-self-start mb-2">Akcesoria</span>
+                <h3 class="h5 card-title">Mata neoprenowa 90 × 90 cm</h3>
+                <p class="card-text">Antypoślizgowa mata chroniąca karty przed zarysowaniem i ułatwiająca podnoszenie żetonów.</p>
+                <div class="mt-auto pt-3">
+                  <p class="price-tag mb-3">119,00 zł</p>
+                  <div class="d-grid gap-2">
+                    <a href="produkt.html" class="btn btn-brand-outline">Szczegóły produktu</a>
+                    <a href="koszyk.html" class="btn btn-cta">Dodaj do koszyka</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcja: Najnowsze wpisy na blogu -->
+    <section class="section-surface py-5 border-top border-bottom" aria-labelledby="blog-heading">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+          <div>
+            <h2 id="blog-heading" class="mb-1">Prosto ze stołu – blog i recenzje</h2>
+            <p class="mb-0">Testujemy nowości, podpowiadamy co wybrać na prezent i relacjonujemy turnieje.</p>
+          </div>
+          <a href="blog.html" class="btn btn-brand-primary">Wszystkie artykuły</a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6">
+            <article class="card card-brand">
+              <img src="img/blog-1.jpg" class="card-img-top" alt="Rozgrywka w grę Kroniki Północy podczas wieczornego testu redakcyjnego">
+              <div class="card-body d-flex flex-column">
+                <span class="badge badge-cta align-self-start mb-2">Recenzja</span>
+                <h3 class="h4 card-title">Kroniki Północy – czy ta strategia zasługuje na miano gry roku?</h3>
+                <p class="card-text">Sprawdziliśmy mechanikę zarządzania zasobami, skalowalność na dwie osoby oraz jakość wykonania komponentów po dziesięciu partiach.</p>
+                <a href="single.html" class="btn btn-brand-primary align-self-start mt-auto">Czytaj recenzję</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <article class="card card-brand">
+              <img src="img/blog-2.jpg" class="card-img-top" alt="Zestaw różnorodnych gier planszowych polecanych dla początkujących graczy">
+              <div class="card-body d-flex flex-column">
+                <span class="badge badge-brand align-self-start mb-2">Poradnik</span>
+                <h3 class="h4 card-title">Jak wybrać pierwszą grę planszową dla rodziny lub paczki znajomych?</h3>
+                <p class="card-text">Przegląd najważniejszych gatunków gier, czasu rozgrywki oraz poziomu trudności zasad, dzięki któremu unikniesz nietrafionego zakupu.</p>
+                <a href="single.html" class="btn btn-brand-primary align-self-start mt-auto">Czytaj poradnik</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcja: Dlaczego warto u nas zamawiać -->
+    <section class="py-5" aria-labelledby="zalety-heading">
+      <div class="container">
+        <h2 id="zalety-heading" class="text-center mb-4">Dlaczego gracze wybierają Kości Zostały Rzucone?</h2>
+        <div class="row g-4 text-center">
+          <div class="col-12 col-md-4">
+            <div class="card card-brand p-4">
+              <h3 class="h5">Pancerne pakowanie paczek</h3>
+              <p class="mb-0">Wiemy, jak ważne są nienaruszone rogi pudełek. Każdą grę zabezpieczamy grubym kartonem i wypełniaczem.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="card card-brand p-4">
+              <h3 class="h5">Doradztwo prawdziwych graczy</h3>
+              <p class="mb-0">Nie wiesz, co wybrać na prezent? Napisz lub odwiedź nasz sklep stacjonarny – pomożemy dopasować tytuł.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="card card-brand p-4">
+              <h3 class="h5">Wypożyczalnia i wieczory z grami</h3>
+              <p class="mb-0">Przetestuj wybrane tytuły na miejscu przed zakupem podczas cotygodniowych spotkań przy stole.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Wspólna stopka -->
+  <footer class="site-footer py-5 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h2 class="h5">Kości Zostały Rzucone</h2>
+          <p class="mb-0">Sklep stacjonarny i internetowy z grami planszowymi, karcianymi, RPG oraz akcesoriami dla graczy w każdym wieku.</p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h2 class="h5">Nawigacja</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="index.html">Strona główna</a></li>
+            <li><a href="sklep.html">Katalog sklepu</a></li>
+            <li><a href="blog.html">Blog i recenzje</a></li>
+            <li><a href="kontakt.html">Kontakt i sklep stacjonarny</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4">
+          <h2 class="h5">Strefa klienta i informacje</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="konto.html">Moje konto</a></li>
+            <li><a href="koszyk.html">Koszyk</a></li>
+            <li><a href="polityka-prywatnosci.html">Polityka prywatności</a></li>
+            <li><a href="404.html">Strona błędu 404 (podgląd)</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-light my-4">
+      <p class="text-center mb-0">&copy; 2026 Kości Zostały Rzucone. Wszelkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 JS Bundle (CDN jsDelivr) -->
+  <script src="https://jsdelivr.net" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
