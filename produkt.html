@@ -199,18 +199,18 @@
       <script>
     const id = new URLSearchParams(window.location.search).get('id') || '1';
     const produkty = {
-      '1': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0', price: '149,95 zł', desc: 'Podstawowa gra taktyczna dla 1–4 graczy z czterema armiami i planszą.', players: '1–4 graczy', time: '30–45 min', age: '10+', lang: 'Polska' },
-      '2': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0: Rok Molocha', price: '119,95 zł', desc: 'Dodatek kampanijny dla 1 gracza ze scenariuszami fabularnymi.', players: '1 gracz', time: '45–60 min', age: '10+', lang: 'Polska' },
+      '1': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0', price: '199,95 zł', desc: 'Podstawowa gra taktyczna dla 1–4 graczy z czterema armiami i planszą.', players: '1–4 graczy', time: '30–45 min', age: '10+', lang: 'Polska i angielska' },
+     '2': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0: Rok Molocha', price: '349,95 zł', desc: 'Odświeżone wydanie podstawowej gry z czterema armiami, nowymi grafikami oraz dodatkowymi wariantami rozgrywki.', players: '1–4 graczy', time: '30–45 min', age: '10+', lang: 'Polska i angielska' },
       '3': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0: Pirates', price: '39,95 zł', desc: 'Dodatkowa armia korsarzy wykorzystująca pola wody na planszy.', players: '2–4 graczy', time: '30 min', age: '10+', lang: 'Polska i angielska' },
       '4': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0: Desert Tribes', price: '39,95 zł', desc: 'Armia pustynnych nomadów stawiająca na mobilność i zasadzki.', players: '2–4 graczy', time: '30 min', age: '10+', lang: 'Polska i angielska' },
       '5': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0: Troglodytes', price: '39,95 zł', desc: 'Dzika frakcja z północy wzmacniająca się w walce wręcz.', players: '2–4 graczy', time: '30 min', age: '10+', lang: 'Polska i angielska' },
       '6': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0: Dancer', price: '39,95 zł', desc: 'Unikalna armia złożona z trzech potężnych obiektów bojowych.', players: '2–4 graczy', time: '30 min', age: '10+', lang: 'Polska i angielska' },
       '7': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0: Mississippi', price: '39,95 zł', desc: 'Zatruta armia paraliżująca i spychająca jednostki wroga.', players: '2–4 graczy', time: '30 min', age: '10+', lang: 'Polska i angielska' },
-      '8': { cat: 'Akcesoria', title: 'Zestaw kości Neuroshima Ostatnia Era', price: '34,90 zł', desc: 'Komplet 7 wielościennych kości RPG ze złotymi cyframi.', players: 'Nie dotyczy', time: 'Nie dotyczy', age: '12+', lang: 'Uniwersalna' },
-      '9': { cat: 'Akcesoria', title: 'Ekran Mistrza Gry – Neuroshima', price: '69,90 zł', desc: 'Trzyczęściowy ekran MG z tabelami zasad i grafiką pustkowi.', players: 'Nie dotyczy', time: 'Nie dotyczy', age: '12+', lang: 'Polska' },
-      '10': { cat: 'Gry fabularne', title: 'Neuroshima Ostatnia Era – Podręcznik Główny', price: '169,00 zł', desc: 'Podręcznik główny do postapokaliptycznej gry fabularnej.', players: '2–6 graczy', time: '2–4 godz.', age: '14+', lang: 'Polska' },
-      '11': { cat: 'Gry fabularne', title: 'Neuroshima RPG: Miami', price: '79,00 zł', desc: 'Dodatek opisujący bagna Florydy i gotową kampanię RPG.', players: '2–6 graczy', time: '2–4 godz.', age: '14+', lang: 'Polska' },
-      '12': { cat: 'Gry fabularne', title: 'Neuroshima RPG: Nowy Jork', price: '79,00 zł', desc: 'Przewodnik po ruinach Manhattanu ze scenariuszami przygód.', players: '2–6 graczy', time: '2–4 godz.', age: '14+', lang: 'Polska' }
+      '8': { cat: 'Akcesoria', title: 'Zestaw kości Neuroshima Ostatnia Era', price: '49,00 zł', desc: 'Komplet 7 wielościennych kości RPG ze złotymi cyframi.', players: 'Nie dotyczy', time: 'Nie dotyczy', age: '12+', lang: 'Uniwersalna' },
+      '9': { cat: 'Akcesoria', title: 'Ekran Mistrza Gry – Neuroshima', price: '29,95 zł', desc: 'Trzyczęściowy ekran MG z tabelami zasad i grafiką pustkowi.', players: 'Nie dotyczy', time: 'Nie dotyczy', age: '12+', lang: 'Polska' },
+      '10': { cat: 'Gry fabularne', title: 'Neuroshima Ostatnia Era – Podręcznik Główny', price: '244,90 zł', desc: 'Podręcznik główny do postapokaliptycznej gry fabularnej.', players: '2–6 graczy', time: '2–4 godz.', age: '14+', lang: 'Polska' },
+      '11': { cat: 'Gry fabularne', title: 'Neuroshima RPG: Miami', price: '35,00 zł', desc: 'Dodatek opisujący bagna Florydy i gotową kampanię RPG.', players: '2–6 graczy', time: '2–4 godz.', age: '14+', lang: 'Polska' },
+      '12': { cat: 'Gry fabularne', title: 'Neuroshima RPG: Nowy Jork', price: '35,00 zł', desc: 'Przewodnik po ruinach Manhattanu ze scenariuszami przygód.', players: '2–6 graczy', time: '2–4 godz.', age: '14+', lang: 'Polska' }
     };
     const p = produkty[id] || produkty['1'];
     document.getElementById('prod-img').src = 'img/produkt-' + id + '.jpg';
