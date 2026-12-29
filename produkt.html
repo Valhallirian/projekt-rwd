@@ -95,18 +95,18 @@
         </ol>
       </nav>
 
-      <!-- Główna karta produktu -->
+       <!-- Główna karta produktu -->
       <section class="section-surface p-3 p-md-5 rounded border mb-5">
         <div class="row g-4 align-items-start">
           <div class="col-12 col-lg-6">
-            <img src="img/produkt-1.jpg" alt="Pudełko oraz rozłożone elementy gry strategicznej Produkt 1" class="img-fluid rounded border">
+            <img id="prod-img" src="img/produkt-1.jpg" alt="Pudełko gry planszowej Neuroshima Hex! 3.0" class="img-fluid rounded border">
           </div>
           <div class="col-12 col-lg-6">
-            <span class="badge badge-brand mb-2">Gry planszowe</span>
-            <h1 class="mb-3">Produkt 1 – Gra strategiczna</h1>
-            <p class="price-tag fs-3 mb-2">179,00 zł</p>
-            <p class="fw-semibold mb-3">Dostępność: W magazynie (wysyłka w 24h)</p>
-            <p class="mb-4">Miejsce na pełny opis wybranej przez Ciebie gry: fabuła, główne mechaniki rozgrywki, zawartość pudełka oraz dla kogo ten tytuł sprawdzi się najlepiej.</p>
+            <span id="prod-cat" class="badge badge-brand mb-2">Gry planszowe</span>
+            <h1 id="prod-title" class="mb-3">Neuroshima Hex! 3.0</h1>
+            <p id="prod-price" class="price-tag fs-3 mb-2">149,95 zł</p>
+            <p class="fw-semibold mb-3">Dostępność: W magazynie (wysyłka w 1 dzień roboczy)</p>
+            <p id="prod-desc" class="mb-4">Kultowa polska gra taktyczna osadzona w postapokaliptycznym świecie. Wybierz jedną z czterech zróżnicowanych armii, wystawiaj jednostki na heksagonalnej planszy i zniszcz sztab przeciwnika.</p>
 
             <!-- Formularz dodania do koszyka -->
             <form action="koszyk.html" method="get" class="row g-3 align-items-end mb-4">
@@ -119,26 +119,26 @@
               </div>
             </form>
 
-            <!-- Specyfikacja techniczna gry -->
-            <h2 class="h5 mb-3">Parametry rozgrywki</h2>
+            <!-- Specyfikacja techniczna -->
+            <h2 class="h5 mb-3">Parametry produktu</h2>
             <div class="table-responsive">
               <table class="table table-bordered mb-0">
                 <tbody>
                   <tr>
                     <th scope="row">Liczba graczy</th>
-                    <td>2–4 osoby</td>
+                    <td id="prod-players">1–4 graczy</td>
                   </tr>
                   <tr>
-                    <th scope="row">Czas rozgrywki</th>
-                    <td>60–90 minut</td>
+                    <th scope="row">Czas gry</th>
+                    <td id="prod-time">30–45 minut</td>
                   </tr>
                   <tr>
-                    <th scope="row">Wiek graczy</th>
-                    <td>od 12 lat</td>
+                    <th scope="row">Wiek od</th>
+                    <td id="prod-age">10 lat</td>
                   </tr>
                   <tr>
                     <th scope="row">Wersja językowa</th>
-                    <td>Polska (instrukcja i karty w języku polskim)</td>
+                    <td id="prod-lang">Polska</td>
                   </tr>
                 </tbody>
               </table>
@@ -196,5 +196,33 @@
     
   <!-- Bootstrap 5.3.3 JS Bundle (CDN jsDelivr) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+      <script>
+    const id = new URLSearchParams(window.location.search).get('id') || '1';
+    const produkty = {
+      '1': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0', price: '149,95 zł', desc: 'Podstawowa gra taktyczna dla 1–4 graczy z czterema armiami i planszą.', players: '1–4 graczy', time: '30–45 min', age: '10+', lang: 'Polska' },
+      '2': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0: Rok Molocha', price: '119,95 zł', desc: 'Dodatek kampanijny dla 1 gracza ze scenariuszami fabularnymi.', players: '1 gracz', time: '45–60 min', age: '10+', lang: 'Polska' },
+      '3': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0: Pirates', price: '39,95 zł', desc: 'Dodatkowa armia korsarzy wykorzystująca pola wody na planszy.', players: '2–4 graczy', time: '30 min', age: '10+', lang: 'Polska i angielska' },
+      '4': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0: Desert Tribes', price: '39,95 zł', desc: 'Armia pustynnych nomadów stawiająca na mobilność i zasadzki.', players: '2–4 graczy', time: '30 min', age: '10+', lang: 'Polska i angielska' },
+      '5': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0: Troglodytes', price: '39,95 zł', desc: 'Dzika frakcja z północy wzmacniająca się w walce wręcz.', players: '2–4 graczy', time: '30 min', age: '10+', lang: 'Polska i angielska' },
+      '6': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0: Dancer', price: '39,95 zł', desc: 'Unikalna armia złożona z trzech potężnych obiektów bojowych.', players: '2–4 graczy', time: '30 min', age: '10+', lang: 'Polska i angielska' },
+      '7': { cat: 'Gry planszowe', title: 'Neuroshima Hex! 3.0: Mississippi', price: '39,95 zł', desc: 'Zatruta armia paraliżująca i spychająca jednostki wroga.', players: '2–4 graczy', time: '30 min', age: '10+', lang: 'Polska i angielska' },
+      '8': { cat: 'Akcesoria', title: 'Zestaw kości Neuroshima Ostatnia Era', price: '34,90 zł', desc: 'Komplet 7 wielościennych kości RPG ze złotymi cyframi.', players: 'Nie dotyczy', time: 'Nie dotyczy', age: '12+', lang: 'Uniwersalna' },
+      '9': { cat: 'Akcesoria', title: 'Ekran Mistrza Gry – Neuroshima', price: '69,90 zł', desc: 'Trzyczęściowy ekran MG z tabelami zasad i grafiką pustkowi.', players: 'Nie dotyczy', time: 'Nie dotyczy', age: '12+', lang: 'Polska' },
+      '10': { cat: 'Gry fabularne', title: 'Neuroshima Ostatnia Era – Podręcznik Główny', price: '169,00 zł', desc: 'Podręcznik główny do postapokaliptycznej gry fabularnej.', players: '2–6 graczy', time: '2–4 godz.', age: '14+', lang: 'Polska' },
+      '11': { cat: 'Gry fabularne', title: 'Neuroshima RPG: Miami', price: '79,00 zł', desc: 'Dodatek opisujący bagna Florydy i gotową kampanię RPG.', players: '2–6 graczy', time: '2–4 godz.', age: '14+', lang: 'Polska' },
+      '12': { cat: 'Gry fabularne', title: 'Neuroshima RPG: Nowy Jork', price: '79,00 zł', desc: 'Przewodnik po ruinach Manhattanu ze scenariuszami przygód.', players: '2–6 graczy', time: '2–4 godz.', age: '14+', lang: 'Polska' }
+    };
+    const p = produkty[id] || produkty['1'];
+    document.getElementById('prod-img').src = 'img/produkt-' + id + '.jpg';
+    document.getElementById('prod-img').alt = p.title;
+    document.getElementById('prod-cat').textContent = p.cat;
+    document.getElementById('prod-title').textContent = p.title;
+    document.getElementById('prod-price').textContent = p.price;
+    document.getElementById('prod-desc').textContent = p.desc;
+    document.getElementById('prod-players').textContent = p.players;
+    document.getElementById('prod-time').textContent = p.time;
+    document.getElementById('prod-age').textContent = p.age;
+    document.getElementById('prod-lang').textContent = p.lang;
+  </script>
 </body>
 </html>
