@@ -76,30 +76,24 @@
         <p class="lead mb-0">Przeglądaj gry planszowe, karciane, fabularne oraz akcesoria dopasowane do Twojej ekipy.</p>
       </header>
 
-      <!-- Pasek filtrowania i sortowania -->
+          <!-- Pasek filtrowania -->
       <section class="section-surface p-3 p-md-4 rounded border mb-4" aria-labelledby="filtry-heading">
-        <h2 id="filtry-heading" class="h5 mb-3">Filtruj i sortuj ofertę</h2>
-        <form action="sklep.html" method="get" class="row g-3 align-items-end">
-          <div class="col-12 col-md-4">
+        <h2 id="filtry-heading" class="h5 mb-3">Filtruj ofertę sklepu</h2>
+        <form id="formularz-filtrow" action="sklep.html" method="get" class="row g-3 align-items-end">
+          <div class="col-12 col-md-5">
             <label for="filtr-kategoria" class="form-label fw-semibold">Kategoria</label>
             <select id="filtr-kategoria" name="kategoria" class="form-select">
-              <option value="wszystkie" selected>Wszystkie produkty</option>
-              <option value="planszowe">Gry planszowe</option>
-              <option value="karciane">Gry karciane</option>
-              <option value="rpg">Gry fabularne (RPG)</option>
-              <option value="akcesoria">Kości, maty i akcesoria</option>
+              <option value="wszystkie" selected>Wszystkie produkty (12)</option>
+              <option value="Gry planszowe">Gry planszowe (7)</option>
+              <option value="Akcesoria">Akcesoria (2)</option>
+              <option value="Gry fabularne">Gry fabularne (3)</option>
             </select>
           </div>
           <div class="col-12 col-md-4">
-            <label for="filtr-gracze" class="form-label fw-semibold">Liczba graczy</label>
-            <select id="filtr-gracze" name="gracze" class="form-select">
-              <option value="dowolna" selected>Dowolna liczba graczy</option>
-              <option value="1-2">1–2 graczy</option>
-              <option value="3-4">3–4 graczy</option>
-              <option value="5-plus">5 i więcej graczy (imprezowe)</option>
-            </select>
+            <label for="filtr-szukaj" class="form-label fw-semibold">Szukaj po nazwie</label>
+            <input type="text" id="filtr-szukaj" name="szukaj" class="form-control" placeholder="np. Pirates, kości, Miami...">
           </div>
-          <div class="col-12 col-md-4 d-grid">
+          <div class="col-12 col-md-3 d-grid">
             <button type="submit" class="btn btn-brand-primary">Zastosuj filtry</button>
           </div>
         </form>
@@ -371,5 +365,30 @@
   
   <!-- Bootstrap 5.3.3 JS Bundle (CDN jsDelivr) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+            <script>
+    const form = document.getElementById('formularz-filtrow');
+    const selectKat = document.getElementById('filtr-kategoria');
+    const inputSzukaj = document.getElementById('filtr-szukaj');
+    const karty = document.querySelectorAll('section[aria-label="Lista produktów w sklepie"] .row > div');
+
+    function filtrujProdukty() {
+      const wybranaKat = selectKat.value;
+      const fraza = inputSzukaj.value.toLowerCase().trim();
+
+      karty.forEach(karta => {
+        const kategoriaKarty = karta.querySelector('.badge').textContent.trim();
+        const tytulKarty = karta.querySelector('.card-title').textContent.toLowerCase();
+        const pasujeKat = (wybranaKat === 'wszystkie' || kategoriaKarty === wybranaKat);
+        const pasujeTekst = tytulKarty.includes(fraza);
+        karta.style.display = (pasujeKat && pasujeTekst) ? '' : 'none';
+      });
+    }
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      filtrujProdukty();
+    });
+    selectKat.addEventListener('change', filtrujProdukty);
+    inputSzukaj.addEventListener('input', filtrujProdukty);
+  </script>
 </body>
 </html>
