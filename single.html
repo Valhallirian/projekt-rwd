@@ -96,26 +96,25 @@
         
         <!-- Główna treść artykułu -->
         <div class="col-12 col-lg-8">
-          <article class="section-surface p-3 p-md-5 rounded border">
+                <article class="section-surface p-3 p-md-5 rounded border">
             <header class="mb-4">
-              <span class="badge badge-cta mb-2">Recenzja</span>
-              <h1 class="mb-3">Recenzja gry strategicznej – czy warto po nią sięgnąć w 2026 roku?</h1>
-              <p class="text-body-secondary mb-0">Opublikowano: 15 grudnia 2026 &bull; Autor: Redakcja Kości Zostały Rzucone &bull; Czas czytania: 5 min</p>
+              <span id="art-cat" class="badge badge-cta mb-2">Gry fabularne (RPG)</span>
+              <h1 id="art-title" class="mb-3">Neuroshima: Ostatnia Era – powrót na pustkowia w nowej edycji od Portal Games i Dark Rabbit</h1>
+              <p id="art-meta" class="text-body-secondary mb-0">Opublikowano: 15 grudnia 2026 &bull; Autor: Redakcja Kości Zostały Rzucone &bull; Czas czytania: 5 min</p>
             </header>
-            <img src="img/blog-1.jpg" alt="Rozgrywka testowa w recenzowaną grę strategiczną na stole" class="img-fluid rounded border mb-4">
-            <p class="lead">Po rozegraniu dziesięciu pełnych partii w różnych składach osobowych sprawdziliśmy, jak tytuł radzi sobie na stole i komu sprawi najwięcej satysfakcji.</p>
-            <h2 class="h4 mt-4 mb-3">Pierwsze wrażenie i wykonanie komponentów</h2>
-            <p>Po otwarciu pudełka od razu zwraca uwagę przemyślana wypraska oraz grubość tektury kafelków planszy. Drewniane znaczniki zasobów świetnie leżą w dłoni, a czytelna ikonografia na kartach pozwala grać bez ciągłego zaglądania do instrukcji.</p>
-            <h2 class="h4 mt-4 mb-3">Zasady i przebieg rozgrywki</h2>
-            <p>Tura gracza sprowadza się do wyboru jednej z czterech głównych akcji, dzięki czemu przestoje między ruchami są minimalne. Gra nagradza długofalowe planowanie, ale pozostawia też miejsce na taktyczne reagowanie na ruchy przeciwników.</p>
-            <h2 class="h4 mt-4 mb-3">Podsumowanie – dla kogo jest ten tytuł?</h2>
-            <p class="mb-4">To świetna propozycja zarówno dla osób znających już podstawowe gry familijne, jak i dla bardziej doświadczonych strategów szukających dynamicznej rozgrywki na około 90 minut.</p>
+
+            <img id="art-img" src="img/blog-1.jpg" alt="Grafika artykułu" class="img-fluid rounded border mb-4">
+
+            <div id="art-body"></div>
 
             <!-- Ramka CTA do sklepu -->
             <div class="card card-brand p-4 mt-4">
-              <h2 class="h5 mb-2">Sprawdź tę grę w naszym sklepie</h2>
-              <p class="mb-3">Produkt jest dostępny od ręki z szybką wysyłką lub odbiorem osobistym w naszym sklepie stacjonarnym.</p>
-              <a href="produkt.html" class="btn btn-cta align-self-start">Przejdź do karty produktu</a>
+              <h2 class="h5 mb-2">Sprawdź gry ze świata Neuroshimy w naszym sklepie</h2>
+              <p class="mb-3">Wszystkie opisywane gry podstawowe, dodatki armijne, podręczniki RPG oraz akcesoria są dostępne od ręki w sklepie online i stacjonarnym w Gliwicach.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <a href="sklep.html" class="btn btn-cta">Przejdź do sklepu</a>
+                <a href="blog.html" class="btn btn-brand-outline">Wróć do listy artykułów</a>
+              </div>
             </div>
           </article>
         </div>
@@ -128,9 +127,11 @@
           </div>
           <div class="card card-brand p-4">
             <h2 class="h5 mb-3">Inne popularne artykuły</h2>
-            <ul class="list-unstyled mb-0">
-              <li><a href="single.html">Jak wybrać pierwszą grę planszową dla rodziny?</a></li>
-              <li><a href="single.html">Pierwsza sesja RPG bez stresu – poradnik</a></li>
+                      <ul class="list-unstyled mb-0">
+              <li class="mb-2"><a href="single.html?id=1">Neuroshima: Ostatnia Era – nowa edycja RPG</a></li>
+              <li class="mb-2"><a href="single.html?id=2">Neuroshima Hex – przewodnik po armiach i dodatkach</a></li>
+              <li class="mb-2"><a href="single.html?id=3">Neuroshima Hex! 3.0: Rok Molocha – recenzja</a></li>
+              <li class="mb-2"><a href="single.html?id=4">Eliminacje Mistrzostw Polski w Gliwicach (12.12)</a></li>
               <li><a href="blog.html">Zobacz wszystkie wpisy na blogu</a></li>
             </ul>
           </div>
@@ -173,5 +174,90 @@
 
     <!-- Bootstrap 5.3.3 JS Bundle (CDN jsDelivr) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+    const artId = new URLSearchParams(window.location.search).get('id') || '1';
+    const artykuly = {
+      '1': {
+        cat: 'Gry fabularne (RPG)',
+        title: 'Neuroshima: Ostatnia Era – powrót na pustkowia w nowej edycji od Portal Games i Dark Rabbit',
+        meta: 'Opublikowano: 15 grudnia 2026 \u2022 Autor: Redakcja Kości Zostały Rzucone \u2022 Czas czytania: 5 min',
+        body: `
+          <p class="lead">Ponad dwie dekady po premierze pierwszej edycji kultowej gry fabularnej wydawnictwo Portal Games we współpracy ze studiem Dark Rabbit otworzyło nowy rozdział w historii zniszczonych Stanów Zjednoczonych. Sprawdzamy, jak prezentuje się Neuroshima: Ostatnia Era i dlaczego warto po nią sięgnąć.</p>
+          <h2 class="h4 mt-4 mb-3">Upadek schronów Asgard i nowy rozdział świata gry</h2>
+          <p>Fabularną granicą oddzielającą klasyczną edycję od Ostatniej Ery jest ujawnienie się uczestników Projektu Ragnarok. Przez lata w sieci zaawansowanych technologicznie schronów Asgard elity społeczne i intelektualne czekały na odpowiedni moment, by wyjść na powierzchnię i odbudować cywilizację. Maszyny Molocha zdołały jednak namierzyć ukryte kompleksy, zmuszając ich mieszkańców do desperackiej ewakuacji i walki o przetrwanie. Nadzieja na szybkie odrodzenie wygasła, a to, co miało być początkiem nowej ery ludzkości, stało się walką o jej przetrwanie.</p>
+          <h2 class="h4 mt-4 mb-3">Mechanika 5E w służbie postapokaliptycznego klimatu</h2>
+          <p>Największą zmianą od strony zasad jest oparcie systemu na mechanice znanej z piątej edycji Dungeons &amp; Dragons (5E), gruntownie zaadaptowanej do bezlitosnych realiów pustkowi. Walka stała się bardziej dynamiczna i taktyczna, a twórcy położyli ogromny nacisk na wykorzystanie terenu oraz osłon.</p>
+          <ul>
+            <li><strong>Sześć klas postaci i traumy:</strong> Każda z sześciu podstawowych klas oferuje trzy specjalizacje na start, pozwalając odtworzyć kultowe profesje z uniwersum, a mechanika traumy wpływa zarówno na fabułę, jak i testy bohatera.</li>
+            <li><strong>Świat bez magii:</strong> Mimo fundamentu w postaci mechaniki 5E, w Neuroshimie nie ma miejsca na czary – liczy się spryt, sprzęt oraz przetrwanie.</li>
+            <li><strong>Bogaty arsenał i pojazdy:</strong> Podręcznik wprowadza rozbudowane zasady starć w pojazdach, szeroki wybór broni i pancerzy oraz system pochodzenia, chorób i sztuczek.</li>
+            <li><strong>Nowe rejony na mapie:</strong> Opis świata szczegółowo przybliża miejsca, które we wcześniejszych wydaniach doczekały się jedynie krótkich wzmianek.</li>
+          </ul>
+          <h2 class="h4 mt-4 mb-3">Podsumowanie – dla weteranów i nowych graczy</h2>
+          <p>Neuroshima: Ostatnia Era zachowuje duszę i surowy klimat oryginału z 2003 roku, oferując jednocześnie przystępne zasady oraz wygodne narzędzia dla Mistrza Gry. Podręcznik główny, kości oraz ekran Mistrza Gry znajdziesz w naszym sklepie.</p>
+        `
+      },
+      '2': {
+        cat: 'Poradnik',
+        title: 'Neuroshima Hex – kompletny przewodnik po grze, armiach podstawowych i pierwszych dodatkach',
+        meta: 'Opublikowano: 8 grudnia 2026 \u2022 Autor: Redakcja Kości Zostały Rzucone \u2022 Czas czytania: 6 min',
+        body: `
+          <p class="lead">Neuroshima Hex to jedna z najważniejszych polskich gier planszowych w historii. Na heksagonalnej planszy dwie do czterech armii walczą o dominację w postapokaliptycznym świecie, a każda partia dostarcza ogromnych emocji w zaledwie 30–45 minut.</p>
+          <h2 class="h4 mt-4 mb-3">Na czym polega rozgrywka?</h2>
+          <p>Każdy gracz dowodzi własną frakcją i stara się zniszczyć sztab przeciwnika, jednocześnie chroniąc własną kwaterę główną. W swojej turze dobierasz trzy żetony z talii, jeden odrzucasz, a dwa zagrywasz na planszę – mogą to być jednostki bojowe, moduły wzmacniające lub żetony natychmiastowej bitwy, po których jednostki atakują zgodnie ze strzałkami inicjatywy.</p>
+          <h2 class="h4 mt-4 mb-3">Cztery armie z pudełka podstawowego</h2>
+          <ul>
+            <li><strong>Posterunek:</strong> Mobilna armia ludzi stawiająca na siłę ognia, szybkie przemieszczanie jednostek i wsparcie taktyczne – idealna na pierwszą partię.</li>
+            <li><strong>Moloch:</strong> Potężna armia maszyn o ogromnej wytrzymałości i sile ataku, wymagająca starannego planowania pozycji na planszy.</li>
+            <li><strong>Borgo:</strong> Agresywna armia mutantów nastawiona na walkę wręcz, wysoką inicjatywę i błyskawiczne szturmy.</li>
+            <li><strong>Hegemonia:</strong> Bezlitosne gangi pustkowi specjalizujące się w walce w zwarciu oraz sieciowaniu wrogich jednostek.</li>
+          </ul>
+          <h2 class="h4 mt-4 mb-3">Które dodatki armijne wybrać w dalszej kolejności?</h2>
+          <p>Po opanowaniu podstawowych frakcji warto sięgnąć po dodatki wprowadzające zupełnie nowe mechaniki: <strong>Pirates</strong> wykorzystujących pola wody do szybkich rajdów, pustynnych nomadów z <strong>Desert Tribes</strong>, niezwykle silnych w zwarciu <strong>Troglodytes</strong>, trującą armię <strong>Mississippi</strong> czy nietypowy zestaw trzech potężnych obiektów bojowych w armii <strong>Dancer</strong>.</p>
+        `
+      },
+      '3': {
+        cat: 'Recenzja',
+        title: 'Neuroshima Hex! 3.0: Rok Molocha – recenzja jubileuszowej edycji podstawowej',
+        meta: 'Opublikowano: 1 grudnia 2026 \u2022 Autor: Redakcja Kości Zostały Rzucone \u2022 Czas czytania: 4 min',
+        body: `
+          <p class="lead">Neuroshima Hex! 3.0: Rok Molocha to nie kolejny mały dodatek, lecz bogato wydana, jubileuszowa edycja podstawowej gry stworzona z myślą o fanach i kolekcjonerach.</p>
+          <h2 class="h4 mt-4 mb-3">Nowa oprawa graficzna i jakość komponentów</h2>
+          <p>Już po otwarciu pudełka widać ogromny skok jakościowy. Wszystkie cztery klasyczne armie (Moloch, Posterunek, Borgo oraz Hegemonia) otrzymały odświeżone, klimatyczne ilustracje, dedykowane planszetki frakcji oraz specjalne znaczniki sztabów. Dwuwarstwowa plansza zapobiega przesuwaniu się żetonów podczas zaciętych starć, a przemyślana wypraska bez trudu mieści pudełko podstawowe wraz z kilkunastoma dodatkowymi armiami.</p>
+          <h2 class="h4 mt-4 mb-3">Dodatkowe warianty rozgrywki i tryb kampanii</h2>
+          <p>Oprócz klasycznych potyczek dla 2–4 graczy, edycja Rok Molocha wprowadza rozbudowane warianty rozgrywki oraz fabularną kampanię opowiadającą o początkach ekspansji maszyn. Dzięki temu gra sprawdza się wyśmienicie nie tylko podczas spotkań ze znajomymi, ale również jako wymagające wyzwanie taktyczne dla jednego gracza.</p>
+          <h2 class="h4 mt-4 mb-3">Czy warto sięgnąć po edycję Rok Molocha?</h2>
+          <p>Jeśli szukasz kompletnego, reprezentacyjnego wydania gry podstawowej albo chcesz uporządkować swoją kolekcję armii w jednym solidnym pudełku, Rok Molocha to zdecydowanie najlepszy wybór na półce.</p>
+        `
+      },
+      '4': {
+        cat: 'Wydarzenia',
+        title: 'Oficjalne Eliminacje do 10. Mistrzostw Polski Neuroshima Hex w naszym sklepie w Gliwicach!',
+        meta: 'Opublikowano: 20 listopada 2026 \u2022 Autor: Zespół Kości Zostały Rzucone \u2022 Czas czytania: 4 min',
+        body: `
+          <p class="lead">To dla nas historyczny moment! Z ogromną radością i dumą ogłaszamy, że otrzymaliśmy oficjalną zgodę i licencję od wydawnictwa Portal Games na organizację turnieju eliminacyjnego do 10. Mistrzostw Polski w grę Neuroshima Hex! 3.0.</p>
+          <h2 class="h4 mt-4 mb-3">Nasze pierwsze tak duże wydarzenie przy stole</h2>
+          <p>Od momentu otwarcia naszego sklepu stacjonarnego i sali gier przy ul. Planszowej 14/2 w Gliwicach marzyliśmy o tym, aby gościć u siebie rozgrywki rangi ogólnopolskiej. Sobotnie eliminacje będą pierwszym tak dużym turniejem organizowanym w naszym lokalu – tym bardziej cieszymy się, że możemy gościć fanów kultowej, polskiej gry taktycznej, od której zaczęła się nasza pasja do planszówek.</p>
+          <p>Przygotowaliśmy dla Was wygodne stanowiska rozgrywek, komplet oficjalnych mat turniejowych oraz chłodne napoje i przekąski, abyście mogli w pełni skupić się na taktyce i walce o awans do wielkiego finału.</p>
+          <h2 class="h4 mt-4 mb-3">Kiedy i gdzie gramy? Harmonogram turnieju</h2>
+          <ul>
+            <li><strong>Data wydarzenia:</strong> Sobota, 12 grudnia 2026 r.</li>
+            <li><strong>Start zapisów i potwierdzenie obecności:</strong> od godziny 10:30</li>
+            <li><strong>Rozpoczęcie pierwszej rundy:</strong> punktualnie o godzinie 11:00</li>
+            <li><strong>Miejsce:</strong> Sklep i sala gier „Kości Zostały Rzucone”, ul. Planszowa 14/2, 44-100 Gliwice</li>
+          </ul>
+          <h2 class="h4 mt-4 mb-3">Zasady turniejowe i zapisy</h2>
+          <p>Turniej zostanie rozegrany w systemie szwajcarskim na oficjalnych zasadach turniejowych wydawnictwa Portal Games. Dopuszczone są wszystkie oficjalnie wydane armie do edycji Neuroshima Hex! 3.0. Zwycięzca turnieju zdobędzie bezpośredni awans do finału 10. Mistrzostw Polski oraz zestaw nagród rzeczowych ufundowanych przez organizatora i wydawcę. Zgłoszenia przyjmujemy przez formularz kontaktowy oraz bezpośrednio w sklepie.</p>
+        `
+      }
+    };
+    const art = artykuly[artId] || artykuly['1'];
+    document.getElementById('art-cat').textContent = art.cat;
+    document.getElementById('art-title').textContent = art.title;
+    document.getElementById('art-meta').textContent = art.meta;
+    document.getElementById('art-img').src = 'img/blog-' + artId + '.jpg';
+    document.getElementById('art-img').alt = art.title;
+    document.getElementById('art-body').innerHTML = art.body;
+  </script>
 </body>
 </html>
