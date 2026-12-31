@@ -147,15 +147,15 @@
         </div>
       </section>
 
-      <!-- Powiązana recenzja na blogu -->
+      <!-- Powiązany artykuł na blogu -->
       <section class="card card-brand p-4" aria-labelledby="recenzja-powiazana">
         <div class="row align-items-center g-3">
           <div class="col-12 col-md-8">
             <h2 id="recenzja-powiazana" class="h4 mb-2">Chcesz poznać szczegóły przed zakupem?</h2>
-            <p class="mb-0">Przeczytaj naszą redakcyjną recenzję tej gry, w której sprawdziliśmy zasady, wykonanie komponentów i wrażenia z rozgrywki.</p>
+            <p id="prod-blog-desc" class="mb-0">Przeczytaj nasz poradnik o grze Neuroshima Hex! 3.0, zasadach rozgrywki oraz poszczególnych armiach.</p>
           </div>
           <div class="col-12 col-md-4 text-md-end">
-            <a href="single.html" class="btn btn-brand-primary">Przeczytaj recenzję</a>
+            <a id="prod-blog-link" href="single.html?id=2" class="btn btn-brand-primary">Przeczytaj poradnik</a>
           </div>
         </div>
       </section>
@@ -223,6 +223,17 @@
     document.getElementById('prod-time').textContent = p.time;
     document.getElementById('prod-age').textContent = p.age;
     document.getElementById('prod-lang').textContent = p.lang;
+            const blogDesc = document.getElementById('prod-blog-desc');
+    const blogLink = document.getElementById('prod-blog-link');
+    if (id === '2') {
+      blogDesc.textContent = 'Przeczytaj naszą recenzję jubileuszowego wydania Neuroshima Hex! 3.0: Rok Molocha.';
+      blogLink.href = 'single.html?id=3';
+      blogLink.textContent = 'Przeczytaj recenzję';
+    } else if (['8', '9', '10', '11', '12'].includes(id)) {
+      blogDesc.textContent = 'Poznaj nową edycję gry fabularnej Neuroshima: Ostatnia Era w artykule na naszym blogu.';
+      blogLink.href = 'single.html?id=1';
+      blogLink.textContent = 'Przeczytaj o Ostatniej Erze';
+    }
   </script>
 </body>
 </html>
