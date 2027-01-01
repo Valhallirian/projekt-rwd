@@ -14,7 +14,6 @@ body {
   max-width: 100%;
   overflow-x: hidden;
 }
-
 body {
   font-family: var(--font-body);
   color: var(--color-text);
@@ -24,18 +23,15 @@ body {
   flex-direction: column;
   min-height: 100vh;
 }
-
 main {
   flex: 1;
 }
-
 h1, h2, h3, h4, h5, h6,
 .navbar-brand {
   font-family: var(--font-heading);
   color: var(--color-primary);
   font-weight: 700;
 }
-
 img {
   max-width: 100%;
   height: auto;
@@ -64,7 +60,6 @@ textarea:focus-visible {
   align-items: center;
   justify-content: center;
 }
-
 .form-control,
 .form-select {
   display: block;
@@ -77,24 +72,20 @@ textarea:focus-visible {
 .site-navbar {
   background-color: var(--color-primary);
 }
-
 .site-navbar .navbar-brand,
 .site-navbar .nav-link {
   color: #fff;
 }
-
 .site-navbar .nav-link:hover,
 .site-navbar .nav-link:focus {
   color: var(--color-secondary);
   text-decoration: underline;
 }
-
 .site-navbar .nav-link.active {
   color: #fff;
   font-weight: 700;
   border-bottom: 3px solid var(--color-cta);
 }
-
 .site-navbar .navbar-toggler {
   border-color: #fff;
   color: #fff;
@@ -108,14 +99,12 @@ textarea:focus-visible {
   font-family: var(--font-heading);
   font-weight: 600;
 }
-
 .btn-cta:hover,
 .btn-cta:focus {
   background-color: var(--color-primary);
   border-color: var(--color-primary);
   color: #fff;
 }
-
 .btn-brand-primary {
   background-color: var(--color-primary);
   border-color: var(--color-primary);
@@ -123,14 +112,12 @@ textarea:focus-visible {
   font-family: var(--font-heading);
   font-weight: 600;
 }
-
 .btn-brand-primary:hover,
 .btn-brand-primary:focus {
   background-color: var(--color-cta);
   border-color: var(--color-cta);
   color: #fff;
 }
-
 .btn-brand-outline {
   background-color: #fff;
   border: 2px solid var(--color-primary);
@@ -138,7 +125,6 @@ textarea:focus-visible {
   font-family: var(--font-heading);
   font-weight: 600;
 }
-
 .btn-brand-outline:hover,
 .btn-brand-outline:focus {
   background-color: var(--color-primary);
@@ -150,34 +136,28 @@ textarea:focus-visible {
   background-color: var(--color-primary);
   color: #fff;
 }
-
 .hero-section h1,
 .hero-section p {
   color: #fff;
 }
-
 .section-surface {
   background-color: #fff;
 }
-
 .card-brand {
   background-color: #fff;
   border: 1px solid var(--color-primary);
   height: 100%;
 }
-
 .badge-brand {
   background-color: var(--color-primary);
   color: #fff;
   font-weight: 600;
 }
-
 .badge-cta {
   background-color: var(--color-cta);
   color: #fff;
   font-weight: 600;
 }
-
 .price-tag {
   font-family: var(--font-heading);
   font-size: 1.25rem;
@@ -193,7 +173,6 @@ textarea:focus-visible {
   display: inline-flex;
   align-items: center;
 }
-
 .breadcrumb-item.active {
   color: var(--color-text);
 }
@@ -203,13 +182,11 @@ textarea:focus-visible {
   background-color: var(--color-primary);
   color: #fff;
 }
-
 .site-footer h2,
 .site-footer h3,
 .site-footer p {
   color: #fff;
 }
-
 .site-footer a {
   color: #fff;
   text-decoration: underline;
@@ -217,8 +194,15 @@ textarea:focus-visible {
   display: inline-flex;
   align-items: center;
 }
-
 .site-footer a:hover,
 .site-footer a:focus {
   color: var(--color-secondary);
+}
+
+/* Biała ikona hamburger menu na granatowym tle (WCAG kontrast) */
+.site-navbar .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.75);
+}
+.site-navbar .navbar-toggler-icon {
+  filter: brightness(0) invert(1);
 }
