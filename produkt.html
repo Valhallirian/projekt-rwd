@@ -91,7 +91,7 @@
         <ol class="breadcrumb mb-0">
           <li class="breadcrumb-item"><a href="index.html">Start</a></li>
           <li class="breadcrumb-item"><a href="sklep.html">Sklep</a></li>
-          <li class="breadcrumb-item active" aria-current="page">Produkt 1 – Gra strategiczna</li>
+          <li id="prod-breadcrumb" class="breadcrumb-item active" aria-current="page">Neuroshima Hex! 3.0</li>
         </ol>
       </nav>
 
@@ -217,6 +217,7 @@
     document.getElementById('prod-img').alt = p.title;
     document.getElementById('prod-cat').textContent = p.cat;
     document.getElementById('prod-title').textContent = p.title;
+    document.getElementById('prod-breadcrumb').textContent = p.title;
     document.getElementById('prod-price').textContent = p.price;
     document.getElementById('prod-desc').textContent = p.desc;
     document.getElementById('prod-players').textContent = p.players;
