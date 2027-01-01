@@ -129,7 +129,7 @@
             </div>
             <div class="d-flex flex-wrap justify-content-between gap-2 mt-4">
               <a href="sklep.html" class="btn btn-brand-outline">Kontynuuj zakupy</a>
-              <a href="koszyk.html" class="btn btn-brand-primary">Przelicz koszyk</a>
+             <button type="button" id="przelicz-btn" class="btn btn-brand-primary">Przelicz koszyk</button>
             </div>
           </section>
         </div>
@@ -195,5 +195,30 @@
   <!-- Bootstrap 5.3.3 JS Bundle (CDN jsDelivr) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+  <script>
+  function formatPLN(kwota) {
+    return kwota.toFixed(2).replace('.', ',') + ' zł';
+  }
+  function przeliczKoszyk() {
+    const ilosc1 = Math.max(1, parseInt(document.getElementById('ilosc-koszyk-1').value) || 1);
+    const ilosc2 = Math.max(1, parseInt(document.getElementById('ilosc-koszyk-2').value) || 1);
+    const wartosc1 = ilosc1 * 39.95;
+    const wartosc2 = ilosc2 * 39.95;
+    const sumaProduktow = wartosc1 + wartosc2;
+    const dostawa = sumaProduktow >= 150 ? 0 : 14.99;
+    const wiersze = document.querySelectorAll('tbody tr');
+    wiersze[0].querySelector('td:last-child').textContent = formatPLN(wartosc1);
+    wiersze[1].querySelector('td:last-child').textContent = formatPLN(wartosc2);
+    const podsumowanie = document.querySelectorAll('#podsumowanie-koszyka ~ div .fw-semibold');
+    podsumowanie[0].textContent = formatPLN(sumaProduktow);
+    podsumowanie[1].textContent = formatPLN(dostawa);
+    document.querySelector('.price-tag').textContent = formatPLN(sumaProduktow + dostawa);
+    const navKoszyk = document.querySelector('.navbar-nav a[href="koszyk.html"]');
+    if (navKoszyk) navKoszyk.textContent = 'Koszyk (' + (ilosc1 + ilosc2) + ')';
+  }
+  document.getElementById('przelicz-btn').addEventListener('click', przeliczKoszyk);
+  document.getElementById('ilosc-koszyk-1').addEventListener('change', przeliczKoszyk);
+  document.getElementById('ilosc-koszyk-2').addEventListener('change', przeliczKoszyk);
+</script>
 </html>
 <body>
