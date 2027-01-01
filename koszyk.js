@@ -121,28 +121,44 @@ document.addEventListener('DOMContentLoaded', () => {
     renderujKoszyk();
   }
   
-  // 4. Renderowanie podsumowania na stronie zamowienie.html
+  // 4. Renderowanie i przeliczanie podsumowania na stronie zamowienie.html
   const listaZam = document.querySelector('aside[aria-labelledby="twoje-zamowienie-heading"] ul');
   if (listaZam) {
-    const koszyk = pobierzKoszyk();
-    const klucze = Object.keys(koszyk).filter(k => KATALOG[k] && koszyk[k] > 0);
-    listaZam.innerHTML = '';
-    let sumaProduktow = 0;
-    klucze.forEach(id => {
-      const p = KATALOG[id];
-      const ilosc = koszyk[id];
-      const wartosc = p.cena * ilosc;
-      sumaProduktow += wartosc;
-      const li = document.createElement('li');
-      li.className = 'd-flex justify-content-between mb-2';
-      li.innerHTML = `<span>${p.nazwa} &times; ${ilosc}</span><span class="fw-semibold">${formatPLN(wartosc)}</span>`;
-      listaZam.appendChild(li);
+    function renderujZamowienie() {
+      const koszyk = pobierzKoszyk();
+      const klucze = Object.keys(koszyk).filter(k => KATALOG[k] && koszyk[k] > 0);
+      listaZam.innerHTML = '';
+      let sumaProduktow = 0;
+      klucze.forEach(id => {
+        const p = KATALOG[id];
+        const ilosc = koszyk[id];
+        const wartosc = p.cena * ilosc;
+        sumaProduktow += wartosc;
+        const li = document.createElement('li');
+        li.className = 'd-flex justify-content-between mb-2';
+        li.innerHTML = `<span>${p.nazwa} &times; ${ilosc}</span><span class="fw-semibold">${formatPLN(wartosc)}</span>`;
+        listaZam.appendChild(li);
+      });
+      const wybranaDostawa = document.querySelector('input[name="dostawa"]:checked')?.value || 'paczkomat';
+      let kosztDostawy = 0;
+      let opisDostawy = 'Dostawa (Odbiór osobisty):';
+      if (wybranaDostawa === 'paczkomat') {
+        opisDostawy = 'Dostawa (Paczkomat 24/7):';
+        kosztDostawy = (sumaProduktow === 0 || sumaProduktow >= 150) ? 0 : 14.99;
+      } else if (wybranaDostawa === 'kurier') {
+        opisDostawy = 'Dostawa (Kurier):';
+        kosztDostawy = (sumaProduktow === 0 || sumaProduktow >= 150) ? 0 : 19.99;
+      }
+      const liDostawa = document.createElement('li');
+      liDostawa.className = 'd-flex justify-content-between';
+      liDostawa.innerHTML = `<span>${opisDostawy}</span><span class="fw-semibold">${formatPLN(kosztDostawy)}</span>`;
+      listaZam.appendChild(liDostawa);
+
+      document.querySelector('aside[aria-labelledby="twoje-zamowienie-heading"] .price-tag').textContent = formatPLN(sumaProduktow + kosztDostawy);
+    }
+    renderujZamowienie();
+    document.querySelectorAll('input[name="dostawa"]').forEach(radio => {
+      radio.addEventListener('change', renderujZamowienie);
     });
-    const dostawa = (sumaProduktow === 0 || sumaProduktow >= 150) ? 0 : 14.99;
-    const liDostawa = document.createElement('li');
-    liDostawa.className = 'd-flex justify-content-between';
-    liDostawa.innerHTML = `<span>Dostawa (Paczkomat 24/7):</span><span class="fw-semibold">${formatPLN(dostawa)}</span>`;
-    listaZam.appendChild(liDostawa);
-    document.querySelector('aside[aria-labelledby="twoje-zamowienie-heading"] .price-tag').textContent = formatPLN(sumaProduktow + dostawa);
   }
 });
